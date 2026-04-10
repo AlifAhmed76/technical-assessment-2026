@@ -1,0 +1,12 @@
+body.page-bg {
+    background: #f4f7fb;
+}
+
+.card {
+    border-radius: 1rem;
+}
+
+.table > :not(caption) > * > * {
+    padding-top: 0.9rem;
+    padding-bottom: 0.9rem;
+}
